@@ -40,20 +40,18 @@ const items: NavItem[] = [
         title: "MAIN PRODUCTS",
         links: [
           { label: "Indian Red Chillies", href: "/products/indian-red-chillies" },
-          { label: "Sona Masoori Rice", href: "/products/indian-rice" },
-          { label: "Ghost Pepper", href: "/products/pepper" },
+          { label: "Organic Jaggery", href: "/products/organic-jaggery" },
+          { label: "Black Pepper", href: "/products/pepper" },
           { label: "Indore Cumin", href: "/products/indore-cumin" },
           { label: "Turmeric", href: "/products/turmeric" },
-          { label: "Makhana", href: "/products/makhana" },
+          
         ],
       },
       {
         title: "OTHER CATEGORIES",
         links: [
-          { label: "coconut shell & charcoal", href: "/products/coconut-shell-charcoal" },
           { label: "Indian spices", href: "/products/indian-spices" },
-          { label: "Botanical Commodities", href: "/products/botanical-commodities" },
-          { label: "Indian Rice", href: "/products/indian-rice" },
+          { label: "Coffee", href: "/products/coffee" },
           { label: "All Products", href: "/products" },
         ],
       },
@@ -65,14 +63,9 @@ const items: NavItem[] = [
     },
   },
   {
-    label: "Markets",
-    href: "/markets",
-    children: [
-      { label: "Middle East", href: "/markets/middle-east" },
-      { label: "Southeast Asia", href: "/markets/southeast-asia" },
-      { label: "Europe", href: "/markets/europe" },
-      { label: "Africa", href: "/markets/africa" },
-    ],
+    label: "Gallery",
+    href: "/gallery",
+    
   },
   { label: "Insights", href: "/insights" },
   { label: "About", href: "/about" },

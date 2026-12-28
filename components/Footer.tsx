@@ -6,19 +6,19 @@ const quickLinks = [
   { label: "About", href: "/about" },
   { label: "Products", href: "/products" },
   { label: "Gallery", href: "/gallery" },
-  { label: "Blog", href: "/blog" },
+  { label: "Blog", href: "/insights" },
   { label: "Contact Us", href: "/contact" },
   { label: "Certificates", href: "/certificates" },
 ];
 
 const productLinks = [
   { label: "Indore Cumin", href: "/products/indore-cumin" },
-  { label: "Guntur Teja Chilli", href: "/products/guntur-teja-chilli" },
-  { label: "Byadgi Chilli", href: "/products/byadgi-chilli" },
+  { label: "Guntur Teja Chilli", href: "/products/indian-red-chillies" },
+  { label: "Byadgi Chilli", href: "/products/indian-red-chillies" },
   { label: "Turmeric", href: "/products/turmeric" },
   { label: "Makhana", href: "/products/makhana" },
   { label: "Coffee", href: "/products/coffee" },
-  { label: "Ghost Pepper", href: "/products/ghost-pepper" },
+  { label: "Black Pepper", href: "/products/black-pepper" },
   { label: "Rice", href: "/products/rice" },
 ];
 
